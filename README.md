@@ -1,2 +1,19 @@
 # cpp-dsa
-C++ solutions and study tracker for data structures, algorithms, design patterns, and concurrency.
+
+Modern C++ solutions and a 177-problem study tracker for data structures, algorithms, design patterns, and concurrency.
+
+## Problem tracker
+
+[`cpp_interview_problems.xlsx`](cpp_interview_problems.xlsx) is the interview study tracker:
+
+- **Core Interview** — 127 problems
+- **IBM OA 50** — 50 problems
+- **Progress** — dashboard that updates from the `Times Solved` column
+
+## Solved problems
+
+| Problem | LeetCode | Solution |
+| --- | --- | --- |
+| LC 1. Two Sum | [two-sum](https://leetcode.com/problems/two-sum/) | [`solutions/arrays-and-hashing/0001_two_sum.cpp`](solutions/arrays-and-hashing/0001_two_sum.cpp) |
+| LC 49. Group Anagrams | [group-anagrams](https://leetcode.com/problems/group-anagrams/) | [`solutions/arrays-and-hashing/0049_group_anagrams.cpp`](solutions/arrays-and-hashing/0049_group_anagrams.cpp) |
+| LC 128. Longest Consecutive Sequence | [longest-consecutive-sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | [`solutions/arrays-and-hashing/0128_longest_consecutive_sequence.cpp`](solutions/arrays-and-hashing/0128_longest_consecutive_sequence.cpp) |
