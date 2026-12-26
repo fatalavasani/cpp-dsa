@@ -4,10 +4,10 @@ Modern C++ solutions and a 177-problem study tracker for data structures, algori
 
 ## Problem tracker
 
-[`cpp_interview_problems.xlsx`](cpp_interview_problems.xlsx) is the interview study tracker:
+[`cpp_interview_problems.xlsx`](cpp_interview_problems.xlsx) is the study tracker, split into a train set and a timed test set:
 
-- **Core Interview** — 127 problems
-- **IBM OA 50** — 50 problems
+- **Train** — 127 problems
+- **Timed Test** — 50 problems
 - **Progress** — dashboard that updates from the `Times Solved` column
 
 ## Solved problems
