@@ -1,27 +1,25 @@
 // LC 739. Daily Temperatures
 // https://leetcode.com/problems/daily-temperatures/
 
-#include <functional>
-#include <queue>
-#include <utility>
+#include <stack>
 #include <vector>
 
 using namespace std;
 
 class Solution {
 public:
-    vector<int> dailyTemperatures(vector<int>& temperatures) {
-        priority_queue<pair<int,int>, vector<pair<int,int>>, greater<pair<int, int>>> min_heap;
-        int n = temperatures.size();
+    vector<int> dailyTemperatures(vector<int>& temps) {
+        int n = temps.size();
         vector<int> res(n, 0);
+        stack<int> st;
         for (int i = 0; i < n; i++){
-            int curr = temperatures[i];
-            while(!min_heap.empty() && min_heap.top().first < curr){
-                int index = min_heap.top().second;
+            int curr = temps[i];
+            while(!st.empty() && temps[st.top()] < curr){
+                int index = st.top();
                 res[index] = i - index;
-                min_heap.pop();
+                st.pop();
             }
-            min_heap.push({curr, i});
+            st.push(i);
         }
         return res;
     }
