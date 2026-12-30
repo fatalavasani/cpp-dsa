@@ -32,3 +32,4 @@ Modern C++ solutions and a 177-problem study tracker for data structures, algori
 | LC 100. Same Tree | [same-tree](https://leetcode.com/problems/same-tree/) | [`solutions/trees-bsts-and-tries/0100_same_tree.cpp`](solutions/trees-bsts-and-tries/0100_same_tree.cpp) |
 | LC 15. 3Sum | [3sum](https://leetcode.com/problems/3sum/) | [`solutions/two-pointers-and-sliding-window/0015_3sum.cpp`](solutions/two-pointers-and-sliding-window/0015_3sum.cpp) |
 | LC 84. Largest Rectangle in Histogram | [largest-rectangle-in-histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | [`solutions/stacks-and-monotonic-stacks/0084_largest_rectangle_in_histogram.cpp`](solutions/stacks-and-monotonic-stacks/0084_largest_rectangle_in_histogram.cpp) |
+| CF 492B. Vanya and Lanterns | [492/B](https://codeforces.com/problemset/problem/492/B) | [`solutions/binary-search/cf_492b_vanya_and_lanterns.cpp`](solutions/binary-search/cf_492b_vanya_and_lanterns.cpp) |
